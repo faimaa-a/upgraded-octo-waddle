@@ -14,7 +14,7 @@ function Brand() {
           <path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
         </svg>
       </span>
-      <span className="brand-wordmark">Golf<span>Heroes</span></span>
+      <span className="brand-wordmark">Swing<span>Master</span></span>
     </Link>
   );
 }
