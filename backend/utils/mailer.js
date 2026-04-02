@@ -23,7 +23,7 @@ function getTransporter() {
 }
 
 async function sendEmail({ to, subject, text, html }) {
-  const from = process.env.MAIL_FROM || 'no-reply@golfheroes.local';
+  const from = process.env.MAIL_FROM || 'no-reply@swingmaster.local';
   const tx = getTransporter();
 
   if (!tx) {

@@ -48,7 +48,7 @@ const adminId = uuidv4();
 db.users.push({
   id: adminId,
   name: "Admin User",
-  email: "admin@golfheroes.com",
+  email: "admin@swingmaster.com",
   password: bcrypt.hashSync("Admin123!", 10),
   role: "admin",
   subscriptionStatus: "active",
@@ -64,7 +64,7 @@ const demoId = uuidv4();
 db.users.push({
   id: demoId,
   name: "Demo Player",
-  email: "player@golfheroes.com",
+  email: "player@swingmaster.com",
   password: bcrypt.hashSync("Player123!", 10),
   role: "subscriber",
   subscriptionStatus: "active",
@@ -253,13 +253,13 @@ db.init = async () => {
     const dupEmails = Object.keys(emailCounts).filter(e=>emailCounts[e]>1);
     if (dupEmails.length) console.warn('Duplicate emails detected in combined users:', dupEmails);
 
-    const adminSeed = seedSnapshot.users.find(u => u.email === 'admin@golfheroes.com');
-    if (!db.users.some(u => u.email === 'admin@golfheroes.com') && adminSeed) {
+    const adminSeed = seedSnapshot.users.find(u => u.email === 'admin@swingmaster.com');
+    if (!db.users.some(u => u.email === 'admin@swingmaster.com') && adminSeed) {
       db.users.push(adminSeed);
     }
 
-    const playerSeed = seedSnapshot.users.find(u => u.email === 'player@golfheroes.com');
-    if (!db.users.some(u => u.email === 'player@golfheroes.com') && playerSeed) {
+    const playerSeed = seedSnapshot.users.find(u => u.email === 'player@swingmaster.com');
+    if (!db.users.some(u => u.email === 'player@swingmaster.com') && playerSeed) {
       db.users.push(playerSeed);
     }
 

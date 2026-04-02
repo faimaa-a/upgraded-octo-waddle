@@ -60,16 +60,16 @@ export default function LoginPage() {
 
           <div className="auth-note-card stack-sm">
             <div style={{ fontWeight: 700, fontSize: '1rem' }}>Demo access</div>
-            <button type="button" className="btn btn-ghost btn-sm" style={{ justifyContent: 'flex-start', background: 'rgba(255,255,255,0.14)', color: 'var(--cream-50)', borderColor: 'rgba(255,255,255,0.12)' }} onClick={() => applyDemo('player@golfheroes.com', 'Player123!')}>
+            <button type="button" className="btn btn-ghost btn-sm" style={{ justifyContent: 'flex-start', background: 'rgba(255,255,255,0.14)', color: 'var(--cream-50)', borderColor: 'rgba(255,255,255,0.12)' }} onClick={() => applyDemo('player@swingmaster.com', 'Player123!')}>
               Use Demo Player
             </button>
-            <button type="button" className="btn btn-ghost btn-sm" style={{ justifyContent: 'flex-start', background: 'rgba(255,255,255,0.14)', color: 'var(--cream-50)', borderColor: 'rgba(255,255,255,0.12)' }} onClick={() => applyDemo('admin@golfheroes.com', 'Admin123!')}>
+            <button type="button" className="btn btn-ghost btn-sm" style={{ justifyContent: 'flex-start', background: 'rgba(255,255,255,0.14)', color: 'var(--cream-50)', borderColor: 'rgba(255,255,255,0.12)' }} onClick={() => applyDemo('admin@swingmaster.com', 'Admin123!')}>
               Use Demo Admin
             </button>
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.76rem', color: 'rgba(255,255,255,0.76)' }}>
-              player@golfheroes.com / Player123!
+              player@swingmaster.com / Player123!
               <br />
-              admin@golfheroes.com / Admin123!
+              admin@swingmaster.com / Admin123!
             </div>
           </div>
         </aside>

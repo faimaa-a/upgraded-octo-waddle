@@ -50,7 +50,7 @@ router.post('/register', async (req, res) => {
 
     await sendEmail({
       to: user.email,
-      subject: 'Welcome to GolfHeroes',
+      subject: 'Welcome to SwingMaster',
       text: 'Your account is ready. Complete your Razorpay subscription payment to unlock score entry, draw participation, and member features.',
     });
 

@@ -1,4 +1,4 @@
-# ⛳ GolfHeroes Platform
+# ⛳ SwingMaster Platform
 
 > Play. Give. Win. — A subscription-based golf platform combining performance tracking, charity giving, and monthly prize draws.
 
@@ -94,8 +94,8 @@ npx vite --port 5175
 
 | Role | Email | Password |
 |---|---|---|
-| Player | player@golfheroes.com | Player123! |
-| Admin | admin@golfheroes.com | Admin123! |
+| Player | player@swingmaster.com | Player123! |
+| Admin | admin@swingmaster.com | Admin123! |
 
 ---
 
@@ -237,21 +237,30 @@ Admin marks paid → status: "paid"
 
 ## 🗄 Production Deployment
 
-### Supabase (replace in-memory db)
-1. Create tables: `users`, `scores`, `draws`, `charities`, `winners`
-2. Replace `db.js` imports in routes with Supabase client
-3. Add `SUPABASE_URL` and `SUPABASE_KEY` to `.env`
+### Single-project Vercel deployment
+This repo is set up to deploy as one Vercel project:
+- the frontend is built into `public/`
+- the Express backend is exposed through `api/server.js`
+- routing is handled by `vercel.json`
 
-### Vercel (frontend)
-```bash
-cd frontend && npm run build
-# Deploy `dist/` to Vercel
-# Set VITE_API_URL env var to your backend URL
+Recommended Vercel environment variables:
+
+```env
+SUPABASE_URL=https://your-project.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
+JWT_SECRET=change_this_to_a_secure_random_string
+FRONTEND_URL=https://your-project.vercel.app
 ```
 
-### Backend hosting
-- Railway, Render, or Fly.io for the Express API
-- Set all `.env` variables in your hosting dashboard
+Notes:
+- `FRONTEND_URL` can be a comma-separated list if you want to allow multiple fixed origins
+- preview `*.vercel.app` origins are allowed automatically by the backend CORS config
+- the frontend already uses relative `/api` calls, so no separate frontend API URL is needed
+
+### Supabase
+1. Run `backend/supabase/schema.sql` in the Supabase SQL editor
+2. Add `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` in Vercel
+3. Rotate any previously exposed service keys before using them in production
 
 ### Payments (Razorpay)
 

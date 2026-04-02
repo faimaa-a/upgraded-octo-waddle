@@ -50,7 +50,7 @@ export default function SubscribePage() {
       const razorpay = new window.Razorpay({
         key: data.razorpayKeyId,
         order_id: data.order.id,
-        name: 'GolfHeroes',
+        name: 'SwingMaster',
         description: `${planLabel} subscription`,
         amount: data.order.amount,
         currency: data.order.currency,

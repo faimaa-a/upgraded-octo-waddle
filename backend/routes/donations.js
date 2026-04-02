@@ -34,7 +34,7 @@ router.post('/', async (req, res) => {
   if (donorEmail) {
     await sendEmail({
       to: donorEmail,
-      subject: 'Donation Confirmation - GolfHeroes',
+      subject: 'Donation Confirmation - SwingMaster',
       text: `Thank you for donating INR ${donation.amount.toFixed(2)} to ${charity.name}.`,
     });
   }

@@ -205,7 +205,7 @@ export default function HomePage() {
       <footer style={{ padding: '32px 0', borderTop: '1px solid var(--border)', background: 'var(--void)' }}>
         <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 16 }}>
           <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700 }}>Golf<span style={{ color: 'var(--lime)' }}>Heroes</span></div>
-          <div style={{ fontSize: '0.78rem', color: 'var(--text-3)' }}>Copyright 2026 GolfHeroes. Play. Give. Win.</div>
+          <div style={{ fontSize: '0.78rem', color: 'var(--text-3)' }}>Copyright 2026 SwingMaster. Play. Give. Win.</div>
           <div style={{ display: 'flex', gap: 20, fontSize: '0.78rem', color: 'var(--text-3)' }}>
             <Link to="/charities" style={{ color: 'inherit' }}>Charities</Link>
             <Link to="/login" style={{ color: 'inherit' }}>Sign In</Link>

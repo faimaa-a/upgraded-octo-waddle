@@ -84,7 +84,7 @@ async function finalizeSuccessfulPayment(subscriptionRecord, paymentDetails = {}
 
   await sendEmail({
     to: user.email,
-    subject: 'Subscription Activated - GolfHeroes',
+    subject: 'Subscription Activated - SwingMaster',
     text: `Your ${PLAN_CONFIG[subscriptionRecord.plan].label} subscription is active. Renewal date: ${new Date(user.subscriptionRenewal).toLocaleDateString('en-GB')}.`,
   });
 
@@ -231,7 +231,7 @@ router.post('/cancel', authenticate, async (req, res) => {
 
   await sendEmail({
     to: user.email,
-    subject: 'Subscription Cancelled - GolfHeroes',
+    subject: 'Subscription Cancelled - SwingMaster',
     text: hasActiveAccess
       ? `Your subscription will cancel at the end of the current billing period on ${new Date(user.subscriptionRenewal).toLocaleDateString('en-GB')}. You will keep access until then.`
       : 'Your subscription has been cancelled. You can reactivate anytime from your account settings.',

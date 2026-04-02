@@ -3,7 +3,7 @@ const db = require('../db');
 const logger = require('../utils/logger');
 const { getLatestSubscriptionRecord } = require('../utils/userSubscriptionState');
 
-const JWT_SECRET = process.env.JWT_SECRET || 'golf_heroes_secret_2026';
+const JWT_SECRET = process.env.JWT_SECRET || 'swingmaster_secret_2026';
 
 const authenticate = async (req, res, next) => {
   const token = req.headers.authorization?.split(' ')[1];

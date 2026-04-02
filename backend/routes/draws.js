@@ -203,7 +203,7 @@ router.post('/publish', authenticate, requireAdmin, async (req, res) => {
     if (!winnerUser?.email) return Promise.resolve();
     return sendEmail({
       to: winnerUser.email,
-      subject: 'Winner Alert - GolfHeroes',
+      subject: 'Winner Alert - SwingMaster',
       text: `Congratulations! You won INR ${Number(w.amount || 0).toFixed(2)} in the ${targetMonth} draw (${w.matchType}). Please submit proof in your dashboard.`,
     });
   }));
